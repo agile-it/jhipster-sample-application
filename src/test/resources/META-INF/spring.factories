@@ -1,0 +1,3 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    net.picocloud.config.SqlTestContainersSpringContextCustomizerFactory,net.picocloud.config.\
+    RedisTestContainersSpringContextCustomizerFactory
